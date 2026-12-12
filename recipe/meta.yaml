@@ -1,5 +1,5 @@
 {% set name = "uftp" %}
-{% set version = "5.0.4" %}
+{% set version = "5.0.5" %}
 
 package:
   name: {{ name }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: http://sourceforge.net/projects/uftp-multicast/files/source-tar/{{ name }}-{{ version }}.tar.gz
-  sha256: 50df3f0e59ebd59ed1b9bc8af991a0187df14d928188ff5f62c3d65adcd113ab
+  sha256: 0f3cd3d7f10ad230ba3335c8a10406bd25bf187abfc519720aecd6c8d5666144
   patches:
     - 0001-install-to-bin.patch
 
